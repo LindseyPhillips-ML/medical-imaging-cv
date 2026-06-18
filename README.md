@@ -46,4 +46,4 @@ Working through a structured self-study path:
 
 ## About
 
-Self-directed AI student working toward a CV engineering role in healthcare imaging. Building in public, committing daily, starting from zero.
+Self-directed AI student working toward a CV engineering role in healthcare imaging. Commiting daily.
